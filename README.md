@@ -6,7 +6,7 @@
 
 > Application d'entraînement aux échecs complète, 100% hors ligne, avec Stockfish intégré.
 
-[🎮 Démo en ligne](#) | [📖 Documentation](#fonctionnalités)
+[🎮 Démo en ligne](https://roque-kbx14xe3i-gilles-projects-3e25b5e9.vercel.app) | [📖 Documentation](#fonctionnalités) | [🚀 Propositions](PROPOSITIONS.md)
 
 ## ✨ Fonctionnalités
 
@@ -36,7 +36,7 @@
 
 ```bash
 # Cloner le dépôt
-git clone https://github.com/votre-username/roque.git
+git clone https://github.com/Gilles-Cyber/roque.git
 cd roque
 
 # Installer les dépendances
