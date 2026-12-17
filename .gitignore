@@ -1,0 +1,8 @@
+node_modules
+dist
+data-src
+scratch
+test-results
+playwright-report
+.vercel
+*.log
