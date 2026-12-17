@@ -3,10 +3,18 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-7.0-blue)](https://www.typescriptlang.org/)
 [![Preact](https://img.shields.io/badge/Preact-11.3-purple)](https://preactjs.com/)
+[![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black)](https://vercel.com)
+[![GitHub](https://img.shields.io/github/stars/Gilles-Cyber/roque?style=social)](https://github.com/Gilles-Cyber/roque)
 
 > Application d'entraînement aux échecs complète, 100% hors ligne, avec Stockfish intégré.
 
 [🎮 Démo en ligne](https://roque-kbx14xe3i-gilles-projects-3e25b5e9.vercel.app) | [📖 Documentation](#fonctionnalités) | [🚀 Propositions](PROPOSITIONS.md)
+
+---
+
+## 🎯 Qu'est-ce que Roque ?
+
+**Roque** est une application web progressive (PWA) qui vous permet de vous entraîner aux échecs de manière moderne et efficace, même hors connexion. Avec Stockfish 19 intégré directement dans votre navigateur, vous bénéficiez d'un entraîneur de niveau mondial accessible partout, tout le temps.
 
 ## ✨ Fonctionnalités
 
